@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#f8fafc] text-gray-800 antialiased;
+  }
+
+  ::selection {
+    @apply bg-accent-100 text-accent-700;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-sm border border-white/20 shadow-premium-sm;
+  }
+  
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-accent-500/30 focus:ring-offset-1 focus:ring-offset-white;
+  }
+}
